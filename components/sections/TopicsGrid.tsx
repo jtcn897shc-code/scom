@@ -22,7 +22,7 @@ export default function TopicsGrid() {
               className={`flex h-full min-h-56 w-full flex-col p-5 text-left transition-colors duration-300 ${on ? fills[i % 5] : ""}`}
             >
               <span className="label opacity-60">{String(i + 1).padStart(2, "0")}</span>
-              <span className="display mt-3 text-3xl leading-[0.9]">{t.category}</span>
+              <span className="display mt-3 text-3xl leading-[0.9] break-words hyphens-auto">{t.category}</span>
               <span className={`mt-3 text-sm transition-opacity ${on ? "opacity-90" : "opacity-60"}`}>{t.idea}</span>
               <span className="mt-auto flex flex-wrap gap-1.5 pt-4">
                 {t.verses.map((v) => (

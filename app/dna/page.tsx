@@ -85,9 +85,9 @@ export default function DnaPage() {
         <div className="wrap mt-20">
           <div className="mb-8 flex items-end justify-between gap-6">
             <h3 className="display text-5xl md:text-7xl">PLIFE</h3>
-            <p className="label text-paper/60">Our core values · tap or hover a card</p>
+            <p className="label text-paper/60"><span className="sm:hidden">Our core values</span><span className="max-sm:hidden">Our core values · tap or hover a card</span></p>
           </div>
-          <Reveal stagger={0.08} className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
+          <Reveal stagger={0.08} className="grid grid-cols-1 gap-2 sm:flex sm:flex-wrap sm:justify-center sm:gap-3 sm:[&>button]:w-[calc((100%-1.5rem)/3)] lg:grid lg:grid-cols-5 lg:[&>button]:w-auto">
             {mission.plife.map((v, i) => (
               <FlipCard key={v.letter + i} letter={v.letter} word={v.word} color={colors[i]} ink={i !== 4} />
             ))}
@@ -121,7 +121,7 @@ export default function DnaPage() {
             <h3 className="display text-5xl md:text-7xl">YOUTH</h3>
             <p className="label">Our values</p>
           </div>
-          <Reveal stagger={0.08} className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
+          <Reveal stagger={0.08} className="grid grid-cols-1 gap-2 sm:flex sm:flex-wrap sm:justify-center sm:gap-3 sm:[&>button]:w-[calc((100%-1.5rem)/3)] lg:grid lg:grid-cols-5 lg:[&>button]:w-auto">
             {cyn.youth.map((v, i) => (
               <FlipCard key={v.letter} letter={v.letter} word={v.word} color={[colors[4], colors[1], colors[0], colors[3], colors[4]][i]} ink={i !== 0 && i !== 4} />
             ))}

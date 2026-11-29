@@ -37,7 +37,7 @@ export default function TeamPage() {
             <Tilt key={r.role} max={7} className="h-full">
               <article className={`group flex h-full flex-col border-2 border-paper/15 p-6 transition-colors duration-300 hover:border-transparent hover:text-ink ${fills[i % 4]}`}>
                 <span className="label opacity-60">{String(i + 1).padStart(2, "0")}</span>
-                <h3 className="display mt-6 text-3xl leading-[0.95]">{r.role}</h3>
+                <h3 className="display mt-6 text-3xl leading-[0.95] break-words hyphens-auto">{r.role}</h3>
                 <ul className="mt-5 space-y-2 text-sm opacity-85">
                   {r.duties.map((d) => (
                     <li key={d} className="flex gap-2"><span aria-hidden="true">·</span>{d}</li>
