@@ -4,6 +4,8 @@ The living manual for the **School Outreach Ministry (SCOM)** of Jesus Is Lord C
 
 > Transforming lives. Transforming campuses. Transforming nations.
 
+**Picking this up in a new session?** Start with [HANDOFF.md](HANDOFF.md): it lists the skills used, the build process, the gotchas, the deploy recipes and the open items.
+
 ## Editing content
 
 All copy lives in typed files in `content/`. Change the text there; you don't need to touch any components.
