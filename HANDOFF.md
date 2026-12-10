@@ -43,6 +43,8 @@ Text on bright colours is always ink.
 
 ## 3. Skills
 
+> The brand-agnostic design process, skill routing and QA gate live in [DESIGN.md](DESIGN.md).
+
 All skills are installed in `.claude/skills/`. Each one was cloned from GitHub into a temp folder, and its skill folders were copied in. `eslint.config.mjs` ignores `.claude/**`, and `.vercelignore` keeps them out of deploys.
 
 | Skill(s) | Source | Used? |
